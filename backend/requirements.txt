@@ -1,0 +1,10 @@
+flask==3.1.0
+flask-cors==5.0.1
+tensorflow==2.19.0
+pillow==11.1.0
+numpy==1.26.4
+scikit-image==0.25.2
+opencv-python-headless==4.11.0.86
+firebase-admin==6.6.0
+python-dotenv==1.0.1
+gunicorn==23.0.0

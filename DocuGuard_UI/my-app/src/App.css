@@ -1,0 +1,4 @@
+.container { background-color: #111827; color: white; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: Arial; }
+h1 { color: #3b82f6; margin-bottom: 2rem; }
+.upload-box { border: 2px dashed #4b5563; padding: 2rem; border-radius: 10px; cursor: pointer; }
+.result { margin-top: 2rem; font-size: 1.5rem; color: #10b981; }

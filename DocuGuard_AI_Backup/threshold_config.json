@@ -1,0 +1,10 @@
+{
+  "authentic_upper": 0.4,
+  "uncertain_upper": 0.6,
+  "optimal_threshold": 0.50073,
+  "description": {
+    "authentic": "prob < 0.4",
+    "uncertain": "0.4 ≤ prob < 0.6",
+    "forged": "prob ≥ 0.6"
+  }
+}
